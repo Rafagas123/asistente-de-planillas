@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SheetSync AI</title>
+    <script>
+      (function() {
+        try {
+          var _fetch = window.fetch;
+          var target = window;
+          while (target && !Object.prototype.hasOwnProperty.call(target, 'fetch')) {
+            target = Object.getPrototypeOf(target);
+          }
+          if (!target) target = window;
+
+          Object.defineProperty(target, 'fetch', {
+            get: function() {
+              return _fetch;
+            },
+            set: function(v) {
+              _fetch = v;
+            },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {
+          console.warn('Fetch patch warning:', e);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

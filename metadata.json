@@ -1,0 +1,6 @@
+{
+  "name": "Extractor de Planillas a Google Sheets",
+  "description": "Extrae automáticamente datos de planillas XLSX (Fecha, Reporte, Cliente, Código, Email, Teléfono, Queja, Acciones) con IA y los sincroniza con Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
